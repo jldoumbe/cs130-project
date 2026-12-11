@@ -10,14 +10,14 @@ I want to create a **useful and creative project**
 ## Interesting data sets
 1. Music CSV File (https://corgis-edu.github.io/corgis/csv/music/)
 
-Am I able to find out what the top songs being played are from this dataset?
+Which music genres tend to have the highest average popularity ratings?
 
 3. Cars CSV File (https://corgis-edu.github.io/corgis/csv/cars/)
 
-Will I be able to find out the fuel consumption of any car even after the date of which this dataset was created?
+Is there a relationship between a car's engine size and its fuel efficiency (MPG)?
 
 ### Question
-How many cars in this dataset get at least 30 miles per gallon on the highway?
+Which music genres tend to have the highest average popularity ratings?
 
 #### How I would answer it
-I would loop through the rows in cars.csv and check the Fuel Information and Highway mpg column. If the value is 30 or higher, I would add 1 to a counter. After checking every row, I would show the total. This column records each car’s highway miles per gallon.
+To find out which music genres has the highest average popularity ratings, I would run a loop through all the rows in the music.csv and look at each genre and popularity column. I would keep track of the total popularity score and the number of songs for each genre. I would add each song's popularity rating in every genre to that genre's total and increase the genre's song count by 1. Then after that I would divide the total popularity for each genre by the number of songs in that genre to find the average popularity rating. Finally, I would compare the averages to identify which genre has the highest average popularity score.
